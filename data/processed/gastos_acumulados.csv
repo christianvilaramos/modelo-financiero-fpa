@@ -1,0 +1,109 @@
+pais,categoria,mes,exceso_usd,exceso_acumulado_usd,exceso_acumulado_pct
+Chile,Administración y TI,1,-245.0,-245.0,-1.6
+Chile,Administración y TI,2,103.0,-142.0,-0.5
+Chile,Administración y TI,3,-28.0,-170.0,-0.4
+Chile,Administración y TI,4,-147.0,-317.0,-0.5
+Chile,Administración y TI,5,175.0,-142.0,-0.2
+Chile,Administración y TI,6,-137.0,-279.0,-0.3
+Chile,Administración y TI,7,381.0,102.0,0.1
+Chile,Administración y TI,8,-67.0,34.0,0.0
+Chile,Administración y TI,9,390.0,425.0,0.3
+Chile,Logística,1,298.0,298.0,1.2
+Chile,Logística,2,1276.0,1574.0,3.1
+Chile,Logística,3,1444.0,3018.0,3.9
+Chile,Logística,4,909.0,3927.0,3.8
+Chile,Logística,5,1293.0,5220.0,4.1
+Chile,Logística,6,1644.0,6864.0,4.4
+Chile,Logística,7,1598.0,8462.0,4.7
+Chile,Logística,8,472.0,8935.0,4.3
+Chile,Logística,9,1460.0,10395.0,4.5
+Chile,Marketing,1,3384.0,3384.0,14.7
+Chile,Marketing,2,4488.0,7872.0,14.9
+Chile,Marketing,3,3872.0,11745.0,15.5
+Chile,Marketing,4,3371.0,15116.0,15.3
+Chile,Marketing,5,5533.0,20648.0,15.7
+Chile,Marketing,6,3456.0,24104.0,15.6
+Chile,Marketing,7,3894.0,27998.0,15.4
+Chile,Marketing,8,3457.0,31455.0,15.4
+Chile,Marketing,9,3675.0,35130.0,15.4
+Chile,Personal,1,364.0,364.0,0.8
+Chile,Personal,2,721.0,1085.0,1.2
+Chile,Personal,3,-677.0,408.0,0.3
+Chile,Personal,4,-103.0,305.0,0.2
+Chile,Personal,5,-457.0,-152.0,-0.1
+Chile,Personal,6,887.0,734.0,0.3
+Chile,Personal,7,741.0,1475.0,0.5
+Chile,Personal,8,1227.0,2702.0,0.7
+Chile,Personal,9,172.0,2874.0,0.7
+Panamá,Administración y TI,1,-38.0,-38.0,-0.4
+Panamá,Administración y TI,2,162.0,124.0,0.7
+Panamá,Administración y TI,3,243.0,367.0,1.3
+Panamá,Administración y TI,4,369.0,736.0,2.0
+Panamá,Administración y TI,5,-214.0,522.0,1.1
+Panamá,Administración y TI,6,200.0,722.0,1.3
+Panamá,Administración y TI,7,-349.0,373.0,0.6
+Panamá,Administración y TI,8,-7.0,366.0,0.5
+Panamá,Administración y TI,9,192.0,558.0,0.7
+Panamá,Logística,1,1914.0,1914.0,12.1
+Panamá,Logística,2,1085.0,2999.0,9.5
+Panamá,Logística,3,1125.0,4124.0,8.7
+Panamá,Logística,4,1354.0,5478.0,8.6
+Panamá,Logística,5,1597.0,7075.0,8.9
+Panamá,Logística,6,1575.0,8650.0,9.1
+Panamá,Logística,7,1447.0,10097.0,9.1
+Panamá,Logística,8,1729.0,11826.0,9.3
+Panamá,Logística,9,1515.0,13341.0,9.4
+Panamá,Marketing,1,130.0,130.0,1.1
+Panamá,Marketing,2,548.0,678.0,2.5
+Panamá,Marketing,3,-110.0,568.0,1.5
+Panamá,Marketing,4,-153.0,415.0,0.8
+Panamá,Marketing,5,446.0,861.0,1.3
+Panamá,Marketing,6,397.0,1258.0,1.6
+Panamá,Marketing,7,164.0,1422.0,1.5
+Panamá,Marketing,8,-274.0,1148.0,1.1
+Panamá,Marketing,9,135.0,1283.0,1.1
+Panamá,Personal,1,-165.0,-165.0,-0.6
+Panamá,Personal,2,693.0,528.0,1.0
+Panamá,Personal,3,34.0,562.0,0.7
+Panamá,Personal,4,318.0,880.0,0.8
+Panamá,Personal,5,-465.0,415.0,0.3
+Panamá,Personal,6,454.0,869.0,0.5
+Panamá,Personal,7,-642.0,227.0,0.1
+Panamá,Personal,8,-996.0,-769.0,-0.3
+Panamá,Personal,9,559.0,-210.0,-0.1
+Perú,Administración y TI,1,1647.0,1647.0,4.4
+Perú,Administración y TI,2,1754.0,3402.0,4.5
+Perú,Administración y TI,3,2662.0,6064.0,5.4
+Perú,Administración y TI,4,1381.0,7445.0,4.9
+Perú,Administración y TI,5,569.0,8014.0,4.2
+Perú,Administración y TI,6,1255.0,9269.0,4.1
+Perú,Administración y TI,7,1879.0,11148.0,4.2
+Perú,Administración y TI,8,598.0,11745.0,3.9
+Perú,Administración y TI,9,3127.0,14872.0,4.4
+Perú,Logística,1,2874.0,2874.0,6.8
+Perú,Logística,2,4126.0,7000.0,8.3
+Perú,Logística,3,4234.0,11234.0,8.9
+Perú,Logística,4,2601.0,13835.0,8.2
+Perú,Logística,5,2816.0,16651.0,7.9
+Perú,Logística,6,3757.0,20408.0,8.1
+Perú,Logística,7,2658.0,23066.0,7.8
+Perú,Logística,8,2063.0,25129.0,7.4
+Perú,Logística,9,3134.0,28263.0,7.4
+Perú,Marketing,1,877.0,877.0,3.1
+Perú,Marketing,2,-532.0,345.0,0.5
+Perú,Marketing,3,137.0,482.0,0.5
+Perú,Marketing,4,515.0,997.0,0.8
+Perú,Marketing,5,-1202.0,-205.0,-0.1
+Perú,Marketing,6,146.0,-59.0,0.0
+Perú,Marketing,7,-135.0,-194.0,-0.1
+Perú,Marketing,8,303.0,109.0,0.0
+Perú,Marketing,9,-424.0,-315.0,-0.1
+Perú,Personal,1,-8379.0,-8379.0,-7.7
+Perú,Personal,2,-3206.0,-11585.0,-5.3
+Perú,Personal,3,-7207.0,-18791.0,-5.8
+Perú,Personal,4,-4307.0,-23099.0,-5.3
+Perú,Personal,5,-3976.0,-27075.0,-5.0
+Perú,Personal,6,-3337.0,-30413.0,-4.7
+Perú,Personal,7,-4837.0,-35250.0,-4.6
+Perú,Personal,8,-3715.0,-38965.0,-4.5
+Perú,Personal,9,-4073.0,-43039.0,-4.4

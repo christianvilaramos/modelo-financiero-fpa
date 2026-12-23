@@ -1,0 +1,145 @@
+mes,pais,categoria,gasto_ppto,gasto
+1,Perú,Personal,108888.8,101049.06
+1,Perú,Marketing,28000.0,29032.17
+1,Perú,Logística,42222.13,45338.07
+1,Perú,Administración y TI,37777.87,39636.73
+1,Chile,Personal,46099.29,46071.36
+1,Chile,Marketing,23085.11,26245.75
+1,Chile,Logística,25709.22,25787.8
+1,Chile,Administración y TI,15070.92,14700.44
+1,Panamá,Personal,27500.0,27335.0
+1,Panamá,Marketing,11900.0,12030.0
+1,Panamá,Logística,15833.0,17747.0
+1,Panamá,Administración y TI,9167.0,9129.0
+2,Perú,Personal,108888.8,106822.1
+2,Perú,Marketing,36000.0,35850.4
+2,Perú,Logística,42222.13,46847.44
+2,Perú,Administración y TI,37777.87,39958.49
+2,Chile,Personal,46099.29,46084.45
+2,Chile,Marketing,29680.85,33632.46
+2,Chile,Logística,25709.22,26561.45
+2,Chile,Administración y TI,15070.92,14935.92
+2,Panamá,Personal,27500.0,28193.0
+2,Panamá,Marketing,15300.0,15848.0
+2,Panamá,Logística,15833.0,16918.0
+2,Panamá,Administración y TI,9167.0,9329.0
+3,Perú,Personal,108888.8,103056.22
+3,Perú,Marketing,28000.0,28517.03
+3,Perú,Logística,42222.13,47084.32
+3,Perú,Administración y TI,37777.87,40986.49
+3,Chile,Personal,46099.29,44896.73
+3,Chile,Marketing,23085.11,26645.71
+3,Chile,Logística,25709.22,26838.92
+3,Chile,Administración y TI,15070.92,14868.9
+3,Panamá,Personal,27500.0,27534.0
+3,Panamá,Marketing,11900.0,11790.0
+3,Panamá,Logística,15833.0,16958.0
+3,Panamá,Administración y TI,9167.0,9410.0
+4,Perú,Personal,108888.8,106570.65
+4,Perú,Marketing,28000.0,29057.07
+4,Perú,Logística,42222.13,45675.82
+4,Perú,Administración y TI,37777.87,39903.8
+4,Chile,Personal,46099.29,44944.44
+4,Chile,Marketing,23085.11,25851.29
+4,Chile,Logística,25709.22,26009.79
+4,Chile,Administración y TI,15070.92,14582.52
+4,Panamá,Personal,27500.0,27818.0
+4,Panamá,Marketing,11900.0,11747.0
+4,Panamá,Logística,15833.0,17187.0
+4,Panamá,Administración y TI,9167.0,9536.0
+5,Perú,Personal,108888.8,107492.35
+5,Perú,Marketing,40000.0,39752.19
+5,Perú,Logística,42222.13,46145.63
+5,Perú,Administración y TI,37777.87,39289.34
+5,Chile,Personal,46099.29,44322.08
+5,Chile,Marketing,32978.72,37397.26
+5,Chile,Logística,25709.22,26220.89
+5,Chile,Administración y TI,15070.92,14805.13
+5,Panamá,Personal,27500.0,27035.0
+5,Panamá,Marketing,17000.0,17446.0
+5,Panamá,Logística,15833.0,17430.0
+5,Panamá,Administración y TI,9167.0,8953.0
+6,Perú,Personal,108888.8,108443.29
+6,Perú,Marketing,28000.0,28917.26
+6,Perú,Logística,42222.13,47238.9
+6,Perú,Administración y TI,37777.87,40102.19
+6,Chile,Personal,46099.29,45299.27
+6,Chile,Marketing,23085.11,25587.91
+6,Chile,Logística,25709.22,26371.69
+6,Chile,Administración y TI,15070.92,14397.92
+6,Panamá,Personal,27500.0,27954.0
+6,Panamá,Marketing,11900.0,12297.0
+6,Panamá,Logística,15833.0,17408.0
+6,Panamá,Administración y TI,9167.0,9367.0
+7,Perú,Personal,108888.8,107788.12
+7,Perú,Marketing,32000.0,33009.12
+7,Perú,Logística,42222.13,46491.71
+7,Perú,Administración y TI,37777.87,41081.22
+7,Chile,Personal,46099.29,45298.19
+7,Chile,Marketing,26382.98,29280.38
+7,Chile,Logística,25709.22,26408.16
+7,Chile,Administración y TI,15070.92,14942.74
+7,Panamá,Personal,27500.0,26858.0
+7,Panamá,Marketing,13600.0,13764.0
+7,Panamá,Logística,15833.0,17280.0
+7,Panamá,Administración y TI,9167.0,8818.0
+8,Perú,Personal,108888.8,109555.56
+8,Perú,Marketing,28000.0,29482.22
+8,Perú,Logística,42222.13,46130.28
+8,Perú,Administración y TI,37777.87,39974.44
+8,Chile,Personal,46099.29,45348.42
+8,Chile,Marketing,23085.11,25432.6
+8,Chile,Logística,25709.22,25087.39
+8,Chile,Administración y TI,15070.92,14376.4
+8,Panamá,Personal,27500.0,26504.0
+8,Panamá,Marketing,11900.0,11626.0
+8,Panamá,Logística,15833.0,17562.0
+8,Panamá,Administración y TI,9167.0,9160.0
+9,Perú,Personal,108888.8,109792.74
+9,Perú,Marketing,28000.0,28885.75
+9,Perú,Logística,42222.13,47510.06
+9,Perú,Administración y TI,37777.87,42847.21
+9,Chile,Personal,46099.29,44112.6
+9,Chile,Marketing,23085.11,25511.67
+9,Chile,Logística,25709.22,25902.05
+9,Chile,Administración y TI,15070.92,14740.02
+9,Panamá,Personal,27500.0,28059.0
+9,Panamá,Marketing,11900.0,12035.0
+9,Panamá,Logística,15833.0,17348.0
+9,Panamá,Administración y TI,9167.0,9359.0
+10,Perú,Personal,108888.8,109050.34
+10,Perú,Marketing,36000.0,37666.47
+10,Perú,Logística,42222.13,47516.57
+10,Perú,Administración y TI,37777.87,41302.73
+10,Chile,Personal,46099.29,44253.08
+10,Chile,Marketing,29680.85,32664.54
+10,Chile,Logística,25709.22,25610.92
+10,Chile,Administración y TI,15070.92,14412.79
+10,Panamá,Personal,27500.0,27476.67
+10,Panamá,Marketing,15300.0,15467.35
+10,Panamá,Logística,15833.0,17315.33
+10,Panamá,Administración y TI,9167.0,9229.0
+11,Perú,Personal,108888.8,109050.34
+11,Perú,Marketing,40000.0,41851.63
+11,Perú,Logística,42222.13,47516.57
+11,Perú,Administración y TI,37777.87,41302.73
+11,Chile,Personal,46099.29,44253.08
+11,Chile,Marketing,32978.72,36293.94
+11,Chile,Logística,25709.22,25610.92
+11,Chile,Administración y TI,15070.92,14412.79
+11,Panamá,Personal,27500.0,27476.67
+11,Panamá,Marketing,17000.0,17185.94
+11,Panamá,Logística,15833.0,17315.33
+11,Panamá,Administración y TI,9167.0,9229.0
+12,Perú,Personal,108888.8,109050.34
+12,Perú,Marketing,48000.0,50221.96
+12,Perú,Logística,42222.13,47516.57
+12,Perú,Administración y TI,37777.87,41302.73
+12,Chile,Personal,46099.29,44253.08
+12,Chile,Marketing,39574.47,43552.72
+12,Chile,Logística,25709.22,25610.92
+12,Chile,Administración y TI,15070.92,14412.79
+12,Panamá,Personal,27500.0,27476.67
+12,Panamá,Marketing,20400.0,20623.13
+12,Panamá,Logística,15833.0,17315.33
+12,Panamá,Administración y TI,9167.0,9229.0
